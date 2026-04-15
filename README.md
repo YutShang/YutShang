@@ -12,8 +12,8 @@
 
 ### 📊 GitHub Stats
 <!-- 统计卡片 -->
-![YutShang's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YutShang&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YutShang&layout=compact&theme=radical&hide_border=true)
+![YutShang's GitHub Stats](https://ghproxy.com/https://github-readme-stats.vercel.app/api?username=YutShang&show_icons=true&theme=radical&hide_border=true)
+![Top Languages](https://ghproxy.com/https://github-readme-stats.vercel.app/api/top-langs/?username=YutShang&layout=compact&theme=radical&hide_border=true)
 
 ### 📈 Recent Activity
 <!--START_SECTION:activity-->
